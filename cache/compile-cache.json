@@ -1,0 +1,16 @@
+{
+  "C:\\Users\\safem\\Desktop\\tp7\\contracts\\Coffre.sol": {
+    "jobHash": "solc-0_8_28-dfe659e7769fd5f85269bcc9134083e3c6a1ca11",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "C:\\Users\\safem\\Desktop\\tp7\\artifacts\\contracts\\Coffre.sol\\Coffre.json"
+    ],
+    "buildInfoPath": "C:\\Users\\safem\\Desktop\\tp7\\artifacts\\build-info\\solc-0_8_28-dfe659e7769fd5f85269bcc9134083e3c6a1ca11.json",
+    "buildInfoOutputPath": "C:\\Users\\safem\\Desktop\\tp7\\artifacts\\build-info\\solc-0_8_28-dfe659e7769fd5f85269bcc9134083e3c6a1ca11.output.json",
+    "typeFilePath": "C:\\Users\\safem\\Desktop\\tp7\\artifacts\\contracts\\Coffre.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "C:\\Users\\safem\\Desktop\\tp7\\artifacts",
+    "emitsTypeDeclarations": true
+  }
+}

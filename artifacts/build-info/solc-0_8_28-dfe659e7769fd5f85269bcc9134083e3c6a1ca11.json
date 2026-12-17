@@ -1,0 +1,42 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-dfe659e7769fd5f85269bcc9134083e3c6a1ca11",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "compilerType": "solc",
+  "userSourceNameMap": {
+    "contracts/Coffre.sol": "project/contracts/Coffre.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode.linkReferences",
+            "evm.bytecode.object",
+            "evm.bytecode.opcodes",
+            "evm.bytecode.sourceMap",
+            "evm.deployedBytecode.immutableReferences",
+            "evm.deployedBytecode.linkReferences",
+            "evm.deployedBytecode.object",
+            "evm.deployedBytecode.opcodes",
+            "evm.deployedBytecode.sourceMap",
+            "evm.methodIdentifiers"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/Coffre.sol": {
+        "content": "\r\n// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.28;\r\n\r\ncontract Coffre {\r\n\r\n    mapping(address => uint256) public soldes;\r\n\r\n    function deposer() public payable {\r\n        soldes[msg.sender] += msg.value;\r\n    }\r\n\r\n    function retirer() public {\r\n        uint256 montant = soldes[msg.sender];\r\n\r\n        require(montant > 0, \"Solde insuffisant\");\r\n\r\n        soldes[msg.sender] = 0;\r\n\r\n        payable(msg.sender).transfer(montant);\r\n    }\r\n}\r\n"
+      }
+    }
+  }
+}
